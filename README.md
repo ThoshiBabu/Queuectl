@@ -2,6 +2,12 @@
 
 A production-grade CLI-based background job queue system with worker processes, exponential backoff retries, Dead Letter Queue (DLQ), output logging, metrics, and web dashboard support.
 
+## 🎥 Demo Video
+
+**[ Watch the Complete Demo Video](https://drive.google.com/file/d/1F4VvKinXn0eNV6BhL8A1wNBy9CxoQtTV/view?usp=sharing)**
+
+See QueueCTL in action! This video demonstrates all features including job enqueueing, worker management, dashboard monitoring, and more.
+
 ## Features
 
 ### Core Features
